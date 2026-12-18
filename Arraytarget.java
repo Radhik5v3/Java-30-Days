@@ -1,0 +1,15 @@
+public class Arraytarget {
+    public static void main(String[] args) {
+        int arr[]={10,20,30,40,50};
+		int target=45;
+		for(int i=0;i<=arr.length-1;i++){
+		    if(arr[i]==target){
+		        System.out.println("found at index 2");
+		    }
+		    else{
+		        System.out.println("not found");
+		    }
+		}
+    }
+    	
+}
